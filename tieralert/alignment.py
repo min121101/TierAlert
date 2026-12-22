@@ -48,7 +48,7 @@ def detect(lev, client, scene, original_options, additions, mode="mention"):
     return dm, opts, dict(evidence, sea={"reverse": row.reverse, "candidates": additions})
 
 
-# Alias policy selected after inspecting errors during development.
+# The public benchmark and four real-report batches informed rule development and version selection.
 # Require possessive syntax or a direct subject role, never just a corporate suffix.
 _marker = re.compile(
     r"(?:['\u2019]s\b|\s+(?:has|have|had|is|was|were|are|will|said|reported|announced|operates|shut|halted|suspended|closed|confirmed|warned|issued)\b)",
