@@ -1,8 +1,12 @@
 # TierAlert
 
-**Firm-specific disruption alerts for multi-tier supply networks**
+**Firm-Specific Disruption Alerts and Review Decisions in Multi-Tier Supply Networks**
 
 TierAlert identifies the operator affected by a reported disruption, checks its upstream paths to each buyer, and returns a decision with supporting suppliers and paths.
+
+![TierAlert architecture showing supplier entity alignment, LEV event detection, conditional NLI verification, and buyer-specific exposure assessment](assets/tieralert-architecture.png)
+
+*Figure 1. TierAlert traces disruptions from the affected operator to each buyer and determines when to review the alert.*
 
 | Decision | Meaning |
 | --- | --- |
