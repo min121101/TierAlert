@@ -1,0 +1,58 @@
+{
+  "profiles": [
+    {
+      "name": "Aster Mobility",
+      "core": "aster mobility",
+      "industry": "Automotive",
+      "countries": [
+        "Canada"
+      ]
+    },
+    {
+      "name": "Birch Motors",
+      "core": "birch motors",
+      "industry": "Automotive",
+      "countries": [
+        "Canada"
+      ]
+    },
+    {
+      "name": "Cobalt Systems",
+      "core": "cobalt systems",
+      "industry": "Automotive",
+      "countries": [
+        "Canada"
+      ]
+    },
+    {
+      "name": "Quartz Components",
+      "core": "quartz components",
+      "industry": "Metals",
+      "countries": [
+        "Canada"
+      ]
+    },
+    {
+      "name": "Topaz Metals",
+      "core": "topaz metals",
+      "industry": "Metals",
+      "countries": [
+        "Canada"
+      ]
+    }
+  ],
+  "edges": [
+    [
+      "Aster Mobility",
+      "Cobalt Systems"
+    ],
+    [
+      "Cobalt Systems",
+      "Quartz Components"
+    ],
+    [
+      "Birch Motors",
+      "Topaz Metals"
+    ]
+  ]
+}

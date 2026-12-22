@@ -1,0 +1,18 @@
+{
+  "depth": 4,
+  "industry_anchor": 0.65,
+  "industry_keep": 0.25,
+  "max_tier": 4,
+  "question_batch": 8,
+  "events": {
+    "Geopolitical": "War, interstate conflict or political instability.",
+    "Trade Policy": "Tariffs, trade wars, export or import restrictions, sanctions on trade or embargoes.",
+    "Natural Disaster": "Earthquake, flood, storm, volcanic eruption or wildfire.",
+    "Labour Strike": "A strike, walkout, union dispute or labour shortage.",
+    "Economic Crisis": "Recession, currency collapse, hyperinflation or other macroeconomic crisis.",
+    "Company Bankruptcy": "A company's insolvency, liquidation or financial distress.",
+    "Cyber Attack": "Ransomware, a data breach or other cyber incident that interrupts operations.",
+    "Pandemic": "A disease outbreak or public health emergency.",
+    "Other": "An ongoing disruption from another cause."
+  }
+}

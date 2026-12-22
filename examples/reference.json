@@ -1,0 +1,38 @@
+[
+  {
+    "report_id": "synthetic-1",
+    "buyer": "Aster Mobility",
+    "alert": true,
+    "supplier": "Quartz Components",
+    "entities": [
+      "Quartz Components"
+    ]
+  },
+  {
+    "report_id": "synthetic-1",
+    "buyer": "Birch Motors",
+    "alert": false,
+    "supplier": "Quartz Components",
+    "entities": [
+      "Quartz Components"
+    ]
+  },
+  {
+    "report_id": "synthetic-2",
+    "buyer": "Aster Mobility",
+    "alert": false,
+    "supplier": "Quartz Components",
+    "entities": [
+      "Quartz Components"
+    ]
+  },
+  {
+    "report_id": "synthetic-2",
+    "buyer": "Birch Motors",
+    "alert": false,
+    "supplier": "Quartz Components",
+    "entities": [
+      "Quartz Components"
+    ]
+  }
+]

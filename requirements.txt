@@ -1,0 +1,6 @@
+torch==2.8.0
+transformers==5.24.1
+peft==0.22.0
+accelerate==1.16.0
+safetensors==0.8.0
+lev @ git+https://github.com/OpenLAIR/lev.git@fd584e9b4893ed040054e10995a77aa339ec3313

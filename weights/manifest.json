@@ -1,0 +1,24 @@
+{
+  "finetuned": {
+    "lev/adapter_config.json": "d2bcbecd68d0548395b9046a7b0f02604dde5c9d7fe350279fee45eab10f56ee",
+    "lev/adapter_model.safetensors": "cefe95f73ab856fee19398870fdf2a0c327d1ac5d200f04dfda8a327d53774cf",
+    "lev/head.pt": "bf6b070db4dc428fa9c8d804bf02a4d8c66074f46e3747927aa109e2839ecaa3",
+    "nli-adapter/adapter_config.json": "74fb6075e08ece4bcfaa4e958a9c48d9ff50655442540bb7ec07d78cda4819ac",
+    "nli-adapter/adapter_model.safetensors": "9f6fc4d4661856441b5f32402544eafbea1b22b0dbdbf814add2cd4220bf0ff9"
+  },
+  "base_models": {
+    "ouro": {
+      "repo": "ByteDance/Ouro-2.6B",
+      "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd"
+    },
+    "bge": {
+      "repo": "BAAI/bge-small-en-v1.5",
+      "sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad"
+    },
+    "nli-base": {
+      "repo": "MoritzLaurer/deberta-v3-base-zeroshot-v1.1-all-33",
+      "sha256": "931a5ebdd83b51e917047911b75ce3b6fe4af3ec2be0feab56d6515c5177f3c5"
+    }
+  },
+  "graph_csv_sha256": "e5192809c1334d46893eea44c53cd2b527c939c2fb88c0e81c9e4e8bf60c784a"
+}

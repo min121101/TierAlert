@@ -1,0 +1,76 @@
+[
+  {
+    "id": "synthetic-1",
+    "text": "Quartz Components has suspended production at its plant effective immediately.",
+    "buyers": [
+      "Aster Mobility",
+      "Birch Motors"
+    ],
+    "candidates": {
+      "countries": [
+        "Canada"
+      ],
+      "companies": [
+        "Quartz Components"
+      ],
+      "industries": [
+        "Metals"
+      ]
+    },
+    "state": {
+      "ongoing_disruption": true,
+      "type": "Other",
+      "scope": "industries",
+      "involved": {
+        "countries": [],
+        "industries": [],
+        "companies": [
+          "Quartz Components"
+        ]
+      }
+    },
+    "support": {
+      "Quartz Components has suspended production at its plant effective immediately.": [
+        0.95,
+        0.05
+      ]
+    }
+  },
+  {
+    "id": "synthetic-2",
+    "text": "Quartz Components will suspend production at its plant next Monday.",
+    "buyers": [
+      "Aster Mobility",
+      "Birch Motors"
+    ],
+    "candidates": {
+      "countries": [
+        "Canada"
+      ],
+      "companies": [
+        "Quartz Components"
+      ],
+      "industries": [
+        "Metals"
+      ]
+    },
+    "state": {
+      "ongoing_disruption": true,
+      "type": "Other",
+      "scope": "industries",
+      "involved": {
+        "countries": [],
+        "industries": [],
+        "companies": [
+          "Quartz Components"
+        ]
+      }
+    },
+    "support": {
+      "Quartz Components will suspend production at its plant next Monday.": [
+        0.04,
+        0.96
+      ]
+    }
+  }
+]
